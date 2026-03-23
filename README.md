@@ -1,13 +1,13 @@
-# EGOS Website
+# Eclipse Labs Website
 
-Official website repository for **EGOS**, a software development company focused on web apps, SaaS, and custom digital solutions.
+Official website repository for Eclipse Labs.
 
 ## About
 This site presents our services, pricing plans, and contact information.
 
 ---
 
-© EGOS
+© Eclipse Labs
 
 ## License
 This project is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)**.  
