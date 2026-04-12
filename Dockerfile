@@ -7,3 +7,7 @@ COPY . .
 
 # Instalación y build
 RUN npm install && npm run build
+
+EXPOSE 8080
+
+CMD ["npm", "run", "preview"]
