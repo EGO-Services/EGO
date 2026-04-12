@@ -8,6 +8,9 @@ export default defineConfig({
   server: {
     port: 8080,
   },
+  preview: {
+    allowedHosts: ['eclipselabs.com.uy'],
+  },
   resolve: {
     alias: {
       '@': path.resolve(__dirname, './src'),
